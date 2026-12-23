@@ -1,0 +1,13 @@
+# Simulated histories and experiment outputs
+/data/stable/
+/data/changing/
+/data/scenarios.csv
+/results/
+/exports/
+/study/figure_*.png
+
+# Local Python files
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/

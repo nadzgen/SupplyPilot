@@ -1,0 +1,101 @@
+﻿sku,name,category,pack_units,pack_php
+P001,Bottled Water 500 mL,Beverages,12,108
+P002,Bottled Water 1 L,Beverages,12,180
+P003,Orange Soda 250 mL,Beverages,12,132
+P004,Cola 250 mL,Beverages,12,132
+P005,Lemon Soda 250 mL,Beverages,12,132
+P006,Iced Tea 350 mL,Beverages,6,120
+P007,Mango Juice 200 mL,Beverages,10,135
+P008,Apple Juice 200 mL,Beverages,10,135
+P009,Sports Drink 350 mL,Beverages,6,144
+P010,Coconut Water 330 mL,Beverages,6,156
+P011,Chocolate Milk 180 mL,Beverages,6,102
+P012,Fresh Milk 250 mL,Beverages,6,114
+P013,Energy Drink 250 mL,Beverages,6,120
+P014,Pineapple Juice 240 mL,Beverages,6,126
+P015,Drinking Water 5 L,Beverages,1,55
+P016,Sardines in Tomato Sauce,Canned goods,6,120
+P017,Spicy Sardines,Canned goods,6,126
+P018,Tuna Flakes in Oil,Canned goods,6,174
+P019,Tuna Afritada,Canned goods,6,186
+P020,Corned Beef 150 g,Canned goods,6,210
+P021,Beef Loaf 150 g,Canned goods,6,156
+P022,Chicken Loaf 150 g,Canned goods,6,162
+P023,Luncheon Meat 165 g,Canned goods,3,144
+P024,Baked Beans 155 g,Canned goods,3,96
+P025,Sweet Corn 425 g,Canned goods,3,126
+P026,Green Peas 155 g,Canned goods,3,72
+P027,Mackerel 155 g,Canned goods,6,174
+P028,Vienna Sausage 130 g,Canned goods,3,123
+P029,Canned Mushrooms 198 g,Canned goods,3,129
+P030,Fruit Cocktail 432 g,Canned goods,1,74
+P031,Chicken Noodles,Instant noodles,12,132
+P032,Beef Noodles,Instant noodles,12,132
+P033,Seafood Noodles,Instant noodles,12,144
+P034,Spicy Pancit Canton,Instant noodles,6,84
+P035,Original Pancit Canton,Instant noodles,6,84
+P036,Calamansi Pancit Canton,Instant noodles,6,84
+P037,Chicken Cup Noodles,Instant noodles,6,120
+P038,Beef Cup Noodles,Instant noodles,6,126
+P039,Seafood Cup Noodles,Instant noodles,6,132
+P040,Instant Sotanghon,Instant noodles,6,102
+P041,Plain Crackers,Snacks and biscuits,8,64
+P042,Butter Crackers,Snacks and biscuits,8,72
+P043,Chocolate Wafers,Snacks and biscuits,10,75
+P044,Vanilla Wafers,Snacks and biscuits,10,75
+P045,Oat Cookies,Snacks and biscuits,6,84
+P046,Cream Sandwich Biscuits,Snacks and biscuits,10,90
+P047,Chocolate Cookies,Snacks and biscuits,6,84
+P048,Corn Chips,Snacks and biscuits,10,85
+P049,Cheese Puffs,Snacks and biscuits,10,85
+P050,Potato Chips,Snacks and biscuits,6,96
+P051,Salted Peanuts,Snacks and biscuits,10,90
+P052,Sweet Popcorn,Snacks and biscuits,6,78
+P053,Banana Chips,Snacks and biscuits,6,108
+P054,Chocolate Bar,Snacks and biscuits,12,144
+P055,Chewing Gum,Snacks and biscuits,12,60
+P056,Bar Soap,Personal care,6,150
+P057,Toothpaste Sachet,Personal care,12,84
+P058,Shampoo Sachet,Personal care,12,72
+P059,Conditioner Sachet,Personal care,12,72
+P060,Toothbrush,Personal care,3,81
+P061,Deodorant Sachet,Personal care,6,54
+P062,Sanitary Pads 8 pcs,Personal care,3,120
+P063,Bath Tissue Roll,Personal care,6,108
+P064,Hand Sanitizer 50 mL,Personal care,3,105
+P065,Facial Tissue Pocket Pack,Personal care,6,78
+P066,Detergent Sachet,Household supplies,6,54
+P067,Laundry Bar,Household supplies,6,132
+P068,Dishwashing Liquid Sachet,Household supplies,12,96
+P069,Fabric Conditioner Sachet,Household supplies,12,84
+P070,Bleach 250 mL,Household supplies,3,69
+P071,Dish Sponge,Household supplies,3,48
+P072,Garbage Bags 10 pcs,Household supplies,1,38
+P073,Matches,Household supplies,10,45
+P074,Paper Towels,Household supplies,1,48
+P075,AA Batteries Pair,Household supplies,3,126
+P076,Soy Sauce Sachet,Condiments,12,72
+P077,Vinegar Sachet,Condiments,12,72
+P078,Fish Sauce 150 mL,Condiments,3,66
+P079,Tomato Ketchup Sachet,Condiments,12,60
+P080,Banana Ketchup 250 g,Condiments,3,99
+P081,Iodized Salt 100 g,Condiments,6,48
+P082,Black Pepper Sachet,Condiments,6,54
+P083,Cooking Oil 250 mL,Condiments,3,111
+P084,Seasoning Mix,Condiments,12,72
+P085,Oyster Sauce Sachet,Condiments,6,84
+P086,Instant Coffee Sachet,Coffee and powdered drinks,12,84
+P087,White Coffee Sachet,Coffee and powdered drinks,12,96
+P088,Black Coffee Sachet,Coffee and powdered drinks,12,72
+P089,Coffee Creamer Sachet,Coffee and powdered drinks,12,72
+P090,Chocolate Drink Sachet,Coffee and powdered drinks,12,108
+P091,Milk Powder Sachet,Coffee and powdered drinks,6,84
+P092,Orange Juice Powder,Coffee and powdered drinks,6,96
+P093,Grape Juice Powder,Coffee and powdered drinks,6,96
+P094,Iced Tea Powder,Coffee and powdered drinks,6,102
+P095,Pineapple Juice Powder,Coffee and powdered drinks,6,96
+P096,White Rice 1 kg,Other groceries,1,48
+P097,Brown Sugar 250 g,Other groceries,4,88
+P098,White Sugar 250 g,Other groceries,4,92
+P099,Chicken Eggs,Other groceries,12,96
+P100,Loaf Bread,Other groceries,1,52
