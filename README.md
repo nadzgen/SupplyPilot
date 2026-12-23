@@ -1,41 +1,26 @@
 # SupplyPilot
 
-SupplyPilot is an offline purchase planner for convenience stores. Given a weekly budget, sales history, and current stock, it recommends which products to restock and how many whole packs to buy for the next seven days.
+SupplyPilot is a proposed restocking tool for convenience stores. It would use sales history, current stock, and a weekly budget to recommend what to buy and how many packs to order. It could run as a point-of-sale (POS) plugin.
 
-## About the study
+## Simulation
 
-This CSC 171 study asks which purchasing strategy fulfills more customer demand on the same budget.
+This repository contains a Python simulation and an offline demo that compare two ways to plan weekly orders.
 
-- **Hill Climbing** adds or swaps packs to cover more of the estimated shortage. If two orders cover the same number of units, it prefers the cheaper one.
-- **Greedy** buys one pack at a time, choosing the pack that reduces the estimated shortage the most per peso.
+- **Hill Climbing** adds or swaps packs to reduce expected shortages.
+- **Greedy** buys one pack at a time, choosing the pack that covers the most unmet demand per peso.
 
-The study uses 60 synthetic datasets with 100 products across nine categories. Both algorithms plan orders using 90 days of store history. Each faces stable and changing demand at weekly budgets of ₱500, ₱1,500, and ₱3,000.
+The simulation uses 100 products, stable and changing demand, and weekly budgets of ₱500, ₱1,500, and ₱3,000. Across 180 paired comparisons, Greedy fulfilled **60.30%** of requested units on average and Hill Climbing fulfilled **59.58%**. These results can guide the design of SupplyPilot's recommendations.
 
-The next seven days of customer requests are reserved for evaluation. Across 180 paired comparisons, **Greedy fulfilled 60.30%** of requested units on average and **Hill Climbing fulfilled 59.58%**.
+## Try the demo
 
-## Quick start
+Download and extract the repository ZIP. Open `SupplyPilot.html` in a browser, choose a budget, and switch between algorithms to compare orders.
 
-Clone the repository or download and extract the ZIP. If `SupplyPilot.html` is included, open it in a browser to try the planner and view the study results. No installation is required.
+## Run the simulation
 
-If the HTML file is missing, the Python setup below builds it.
+Use Python 3.14. From the project folder, run the following command.
 
-## Reproduce the study with Python
-
-1. Install Python 3.12. The study uses only the Python standard library.
-2. Open a terminal in the project folder containing `run.py`.
-3. Run the full study with the command below. It replaces generated datasets, result CSVs, and `SupplyPilot.html`.
-
-```powershell
+```bash
 python run.py all
 ```
 
-The command generates 60 datasets, completes **810 runs** (360 main and 450 supplementary), and verifies the results. Look for `PASS` in the terminal. Open `SupplyPilot.html` to explore the results or review the CSV files in `results/`.
-
-## Other commands
-
-| Command | Purpose |
-| --- | --- |
-| `python demo.py` | Plan an order interactively and save it to `exports/`. |
-| `python run.py study` | Reuse existing datasets to rebuild the results and offline planner. |
-| `python run.py verify` | Check saved orders, budget limits, and test-week fulfillment. |
-| `python -m unittest discover -s tests -v` | Run the 13 unit tests. |
+This runs and verifies all 810 purchase plans. It overwrites the generated datasets, the CSV files in `results/`, and `SupplyPilot.html`.
