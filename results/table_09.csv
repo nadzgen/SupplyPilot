@@ -1,0 +1,7 @@
+﻿scenario,budget,wins,ties,losses,n
+stable,500,17,2,11,30
+stable,1500,11,1,18,30
+stable,3000,4,3,23,30
+changing,500,22,4,4,30
+changing,1500,4,4,22,30
+changing,3000,7,3,20,30

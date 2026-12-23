@@ -1,0 +1,5 @@
+﻿run_id,sku,name,stock,start,end,days_used,sales_used,fallback,weekly,shortage,pack_units,pack_php,packs,purchased,spend_php,covered,reason,requested,fulfilled,closing
+stable-1001-500-updated,P076,Soy Sauce Sachet,1,63,90,23,40,0,13,12,12,72,1,12,72,12,Covers the full shortage of 12 units.,10,10,3
+stable-1001-500-updated,P086,Instant Coffee Sachet,1,63,90,26,145,0,40,39,12,84,3,36,252,36,Covers 36 of 39 units. Gap of 3.,33,33,4
+stable-1001-500-updated,P089,Coffee Creamer Sachet,7,63,90,28,70,0,18,11,12,72,1,12,72,11,Covers the shortage of 11. Packaging adds 1 extra.,12,12,7
+stable-1001-500-updated,P099,Chicken Eggs,11,63,90,28,134,0,34,23,12,96,1,12,96,12,Covers 12 of 23 units. Gap of 11.,38,23,0

@@ -1,5 +1,4 @@
 # Simulated histories and experiment outputs
-/results/
 /exports/
 /study/figure_*.png
 
@@ -8,3 +7,4 @@ __pycache__/
 *.py[cod]
 .venv/
 .pytest_cache/
+.vscode/
