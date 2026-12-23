@@ -1,7 +1,4 @@
 # Simulated histories and experiment outputs
-/data/stable/
-/data/changing/
-/data/scenarios.csv
 /results/
 /exports/
 /study/figure_*.png
